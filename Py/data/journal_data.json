@@ -1,0 +1,95 @@
+[
+    {
+        "kelas": "tkj2",
+        "tanggal": "16-11-2025",
+        "hari": "minggu",
+        "pelajaran": [
+            {
+                "jam": 1,
+                "mapel": "IPA",
+                "guru": "y",
+                "materi": "y",
+                "hadir": 32,
+                "tidak_hadir": 5
+            },
+            {
+                "jam": 2,
+                "mapel": "IPS",
+                "guru": "y",
+                "materi": "y",
+                "hadir": 33,
+                "tidak_hadir": 4
+            },
+            {
+                "jam": 3,
+                "mapel": "MTK",
+                "guru": "y",
+                "materi": "y",
+                "hadir": 33,
+                "tidak_hadir": 4
+            }
+        ]
+    },
+    {
+        "kelas": "tkj2",
+        "tanggal": "16-11-2025",
+        "hari": "minggu",
+        "pelajaran": [
+            {
+                "jam": 1,
+                "mapel": "IPA",
+                "guru": "y",
+                "materi": "y",
+                "hadir": 33,
+                "tidak_hadir": 4
+            },
+            {
+                "jam": 2,
+                "mapel": "IPS",
+                "guru": "y",
+                "materi": "y",
+                "hadir": 33,
+                "tidak_hadir": 4
+            },
+            {
+                "jam": 3,
+                "mapel": "MTK",
+                "guru": "y",
+                "materi": "y",
+                "hadir": 33,
+                "tidak_hadir": 4
+            }
+        ]
+    },
+    {
+        "kelas": "tkj2",
+        "tanggal": "16-11-2025",
+        "hari": "minggu",
+        "pelajaran": [
+            {
+                "jam": 1,
+                "mapel": "IPA",
+                "guru": "jdia",
+                "materi": "jsaids",
+                "hadir": 34,
+                "tidak_hadir": 3
+            },
+            {
+                "jam": 2,
+                "mapel": "IPS",
+                "guru": "-",
+                "materi": "Guru tidak hadir (opsi skip)",
+                "hadir": "-",
+                "tidak_hadir": "-"
+            },
+            {
+                "jam": 3,
+                "mapel": "MTK",
+                "guru": "-",
+                "materi": "Guru tidak hadir (opsi skip)",
+                "hadir": "-",
+                "tidak_hadir": "-"
+            }
+        ]
+    }
+]

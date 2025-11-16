@@ -1,0 +1,17 @@
+{
+  "tkj1": {
+    "senin": ["JARDAS"],
+    "selasa": ["B.ING", "INFOR", "PKN", "AGAMA"],
+    "rabu": ["TELKOM", "JARINGAN", "B.INDO"],
+    "kamis": ["IPA", "IPS", "PJOK"],
+    "jum'at" : ["BK", "B.JAWA", "MAT"] 
+  },
+  "tkj2": {
+    "senin": ["PJOK", "SEJARAH", "PANCASILA", "SENI"],
+    "selasa": ["TELKOM", "B.ING", "B.INDO"],
+    "rabu": ["AGAMA", "JARDAS"],
+    "kamis": ["INFOR", "IPS", "IPA"],
+    "jum'at" : ["BK", "B.JAWA", "MAT"],
+    "minggu" : ["IPA", "IPS", "MTK"]
+  }
+}
